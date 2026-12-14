@@ -9,7 +9,6 @@ print("Total:", result)
 
 output
 
-Also try Visualize to understand code.
 First number: 10
 Second number: 20
 Total: 30
